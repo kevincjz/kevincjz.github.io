@@ -1,0 +1,82 @@
+nav a[aria-current="page"] {
+  text-decoration: underline 2px rgb(var(--color-primary-500));
+  text-underline-offset: .3em;
+}
+.app-list {
+  --rule: var(--color-neutral-200);
+  --muted: var(--color-neutral-600);
+  --accent: var(--color-primary-700);
+  margin-top: 2rem;
+  border-bottom: 1px solid rgb(var(--rule));
+}
+.dark .app-list {
+  --rule: var(--color-neutral-700);
+  --muted: var(--color-neutral-300);
+  --accent: var(--color-primary-300);
+}
+.app-list article {
+  position: relative;
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: 2rem;
+  row-gap: .5rem;
+  padding: 2.25rem 2.75rem 2.25rem 0;
+  border-top: 1px solid rgb(var(--rule));
+}
+.app-list img {
+  width: 100%;
+  grid-row: span 3;
+  border-radius: 23%;
+  outline: 1px solid rgba(var(--color-neutral-500), .18);
+  outline-offset: -1px;
+}
+.app-list h2 {
+  font-size: clamp(1.4rem, 3vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.25;
+}
+.app-list p {
+  max-width: 54ch;
+  color: rgb(var(--muted));
+}
+.app-list .availability {
+  color: rgb(var(--accent));
+  font-size: .925rem;
+  font-weight: 550;
+  line-height: 1.5;
+}
+.app-list a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.app-list a svg {
+  width: 1.5rem;
+  position: absolute;
+  right: .25rem;
+  top: calc(50% - .75rem);
+  color: rgb(var(--accent));
+}
+.app-list a:focus-visible::after {
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 4px;
+  border-radius: .35rem;
+}
+.app-list a:hover, .app-list a:focus-visible {
+  text-decoration: underline 2px rgb(var(--color-primary-500));
+  text-underline-offset: .2em;
+}
+@media (max-width: 42rem) {
+  .app-list { margin-top: 1.5rem; }
+  .app-list article {
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    padding: 1.5rem 0;
+    column-gap: 1rem;
+  }
+  .app-list img { grid-row: auto; }
+  .app-list h2 { padding-right: 2rem; }
+  .app-list a svg { top: 2.5rem; }
+  .app-list p { grid-column: 1 / -1; }
+}

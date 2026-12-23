@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insight Bell · One question. Quietly.</title>
+  <meta name="description" content="A quiet contemplation app for iPhone, iPad and Apple Watch. Try a question, hear the bell and find a moment to sit.">
+  <link rel="canonical" href="https://kevincjz.com/apps/insight-bell/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kevincjz.com/apps/insight-bell/">
+  <meta property="og:title" content="Insight Bell · One question. Quietly.">
+  <meta property="og:description" content="Sit with a question for a minute. A soft bell marks the beginning and the end.">
+  <meta property="og:image" content="https://kevincjz.com/apps/insight-bell/icon.png">
+  <meta property="og:image:alt" content="The Insight Bell icon, a bronze bell on a warm ivory background">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="landing.css">
+  <script src="landing.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="./" aria-current="page"><img src="icon.png" width="40" height="40" alt="">Insight Bell</a>
+    <nav aria-label="Site">
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </header>
+  <main id="content">
+    <section class="intro" aria-labelledby="tagline">
+      <div class="copy">
+        <h1 id="tagline">One question.<br><em>Quietly.</em></h1>
+        <p>Take a minute to sit with a question. A soft bell marks the beginning and the end.</p>
+        <div class="actions">
+          <audio id="bell" preload="none" src="bell.wav" controls aria-label="Insight Bell sound"></audio>
+          <button id="listen" type="button" hidden>
+            <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6 10a6 6 0 0 1 12 0c0 5 2.5 5.8 2.5 7.2 0 .5-.5.8-1.1.8H4.6c-.6 0-1.1-.3-1.1-.8C3.5 15.8 6 15 6 10ZM10 21a3.3 3.3 0 0 0 4 0M12 2v2"/></svg>
+            <span>Hear the bell</span>
+          </button>
+          <a href="#question">Try a question <span aria-hidden="true">↓</span></a>
+        </div>
+        <small>Coming soon to iPhone, iPad and Apple Watch</small>
+      </div>
+      <div class="stage">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="phone"><img src="today.png" fetchpriority="high" width="1320" height="2868" alt="Insight Bell on iPhone, ready to start a three-minute sitting with the question “What is here before the label?”"></div>
+      </div>
+    </section>
+    <section class="question" id="question" aria-label="Sample contemplation">
+      <p class="eyebrow">A moment to pause</p>
+      <h2 id="prompt" aria-live="polite" aria-atomic="true">Before naming it, what is this sensation?</h2>
+      <button id="another" type="button" hidden>Another question <span aria-hidden="true">→</span></button>
+    </section>
+    <section class="practice" aria-labelledby="practice-title">
+      <div class="watch"><img loading="lazy" src="watch.jpg" width="422" height="514" alt="The same question on Apple Watch, with One quiet minute and Another controls"></div>
+      <div>
+        <h2 id="practice-title">A practice of your own</h2>
+        <p>Sit for 1, 3, 5 or 10 minutes. Keep the countdown in view or hide it. On Apple Watch, take one quiet minute right where you are.</p>
+        <p>Choose a question from the library or write one yourself. It stays with you throughout the sitting. When you finish, the next question is waiting.</p>
+        <p>Insight Bell works offline, without an account. Your questions and history stay on your devices unless you choose to export them.</p>
+        <a href="support/">Explore the guide <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="/apps/">← All apps</a>
+    <a href="privacy/">Privacy policy</a>
+    <a href="support/#contact">Contact</a>
+  </footer>
+</body>
+</html>

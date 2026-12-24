@@ -28,6 +28,8 @@
         <summary>Jump to a topic</summary>
         <ul>
         <li><a href="#information-stored-on-your-devices">Information stored on your devices</a></li>
+        <li><a href="#optional-icloud-prompt-sync">Optional iCloud prompt sync</a></li>
+        <li><a href="#apple-health">Apple Health</a></li>
         <li><a href="#optional-exports">Optional exports</a></li>
         <li><a href="#notifications">Notifications</a></li>
         <li><a href="#shortcuts">Shortcuts</a></li>
@@ -41,6 +43,8 @@
         <p>On this page</p>
         <ul>
         <li><a href="#information-stored-on-your-devices">Information stored on your devices</a></li>
+        <li><a href="#optional-icloud-prompt-sync">Optional iCloud prompt sync</a></li>
+        <li><a href="#apple-health">Apple Health</a></li>
         <li><a href="#optional-exports">Optional exports</a></li>
         <li><a href="#notifications">Notifications</a></li>
         <li><a href="#shortcuts">Shortcuts</a></li>
@@ -52,13 +56,26 @@
       </div>
     </nav>
     <article aria-label="Privacy policy">
-      <p>Effective date: August 4, 2026</p>
-      <p>Insight Bell is designed to work without an account, advertising, analytics, or a backend service. We do not collect, transmit, sell, or share personal data.</p>
+      <p>Effective December 24, 2026</p>
+      <p>You can use Insight Bell offline without creating an account. We do not collect or sell your personal data. The app has no ads or analytics.</p>
       <section id="information-stored-on-your-devices" class="level2">
       <h2>Information stored on your devices</h2>
       <p>Insight Bell stores your prompt library, current prompt, tutorial state, notification preferences, practice history, and Apple Watch synchronization state locally on your devices. Practice history contains the date, duration, prompt theme, prompt text at the time of practice, and whether the sitting took place on iPhone, iPad, or Apple Watch. The app and widget share app information using an Apple App Group. The paired Apple Watch app exchanges prompts and practice records through Apple’s WatchConnectivity service.</p>
       <p>This locally stored information is used only to provide the app’s features. It is not sent to Insight Bell or to third-party analytics or advertising services. You can clear practice history at any time from the History tab. To prevent a delayed Watch transfer from bringing back a deleted sitting, the app keeps identifiers for deleted Watch sittings and the time you last cleared history. These identifiers contain no prompt text.</p>
       <p>If some records cannot be read, Insight Bell keeps a local recovery copy of the affected library or history. Restoring the original prompts deletes the library recovery copy. Clearing history deletes the history recovery copy.</p>
+      </section>
+      <section id="optional-icloud-prompt-sync" class="level2">
+      <h2>Optional iCloud prompt sync</h2>
+      <p><strong>Sync prompts</strong> is off by default. You can turn it on separately on each iPhone or iPad in <strong>Prompts → iCloud</strong>. Insight Bell then stores a copy of your prompt library in your private iCloud Drive storage. The developer cannot access that copy.</p>
+      <p>The library includes question text, themes, order and whether each prompt is active or paused. To merge changes, the app also syncs identifiers for prompts and devices, revision information and markers for deleted prompts. These identifiers let the app distinguish changes made on different devices. Edits, deletions and restoring the original prompts can affect every device with prompt sync enabled for the same Apple Account.</p>
+      <p>Prompt sync excludes your Today selection, practice history, notifications, Health data and preferences. Apple Watch receives prompts through the paired iPhone. If the Apple Account changes, the app pauses prompt sync.</p>
+      <p>Turning off <strong>Sync prompts</strong> stops syncing on that device. It leaves both the local library and the iCloud copy in place. To remove an individual question from the synced library, delete it in <strong>Prompts</strong> while sync is on and allow time for the change to reach your other devices. Past sittings in History and exported files can still contain the question.</p>
+      </section>
+      <section id="apple-health" class="level2">
+      <h2>Apple Health</h2>
+      <p>In versions that support Apple Health, <strong>Save Mindful Minutes</strong> is off by default. If you turn it on and grant permission, Insight Bell uses HealthKit to add new sittings to Mindful Minutes. Your paired iPhone saves Apple Watch sittings when they sync. Earlier sittings stay out of Health.</p>
+      <p>Insight Bell writes each sitting’s start and end times, along with a random identifier and version to prevent duplicates. It never writes your question or theme to Health or reads your Health data. The app stores the date you turned this on locally. It keeps a local list of pending sitting identifiers until those sittings are saved or removed.</p>
+      <p>Turn off <strong>Save Mindful Minutes</strong> in <strong>Bells</strong> to stop future saves. You can also revoke permission in Health. Turning the feature off or deleting your Insight Bell history leaves existing Health entries in place. You can delete those entries in Health. Your Health settings control how Apple syncs them across your devices.</p>
       </section>
       <section id="optional-exports" class="level2">
       <h2>Optional exports</h2>
@@ -74,7 +91,7 @@
       </section>
       <section id="third-parties" class="level2">
       <h2>Third parties</h2>
-      <p>Insight Bell does not include third-party analytics, advertising, tracking, or account SDKs. Apple may process information as part of operating the App Store, iCloud device backup, notifications, widgets, and Watch connectivity under Apple’s own privacy policy and your device settings.</p>
+      <p>Insight Bell does not include third-party analytics, advertising, tracking, or account SDKs. Apple may process information as part of operating the App Store, iCloud Drive, iCloud device backup, Apple Health, notifications, widgets and Watch connectivity under Apple’s own privacy policy and your device settings.</p>
       </section>
       <section id="children" class="level2">
       <h2>Children</h2>

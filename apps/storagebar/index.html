@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StorageBar · Clears clutter. Asks first.</title>
+  <meta name="description" content="A Mac menu bar app for people who build software. See your free space and choose which build folders, caches and leftovers to clear. In development.">
+  <link rel="canonical" href="https://kevincjz.com/apps/storagebar/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kevincjz.com/apps/storagebar/">
+  <meta property="og:title" content="StorageBar · Clears clutter. Asks first.">
+  <meta property="og:description" content="See your free space. Clear what your builds leave behind. In development for Mac.">
+  <meta property="og:image" content="https://kevincjz.com/apps/storagebar/choose.png">
+  <meta property="og:image:alt" content="The StorageBar window, listing build folders, caches and simulators that can be cleared">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="../app-page.css">
+</head>
+<body class="storagebar">
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="./" aria-current="page"><img src="icon.svg" width="40" height="40" alt="">StorageBar</a>
+    <nav aria-label="Site">
+      <a href="/apps/">All apps</a>
+    </nav>
+  </header>
+  <main id="content">
+    <section class="intro" aria-labelledby="tagline">
+      <div class="copy">
+        <h1 id="tagline">Clears clutter. <em>Asks first.</em></h1>
+        <p>StorageBar shows your Mac’s free space in the menu bar and warns you when it runs low. When you want room, it lists what your builds have left behind, and you choose what goes.</p>
+        <p class="status">In development for Mac. Not available to download yet.</p>
+      </div>
+      <div class="stage window"><img src="choose.png" fetchpriority="high" width="780" height="844" alt="The “Choose what to clear” window. Items are grouped as safe to clear, build folders in protected projects, simulators, test copies and folders that may hold unsaved work."></div>
+    </section>
+    <section class="wash" aria-labelledby="list">
+      <h2 id="list">One list, sorted by what clearing costs you</h2>
+      <p>Nothing is ticked when the list opens. StorageBar asks once before it clears, and it never clears by itself.</p>
+      <ul class="columns">
+        <li><h3>Safe to clear</h3><p>Build folders such as <code>node_modules</code> and <code>.next</code> in projects unchanged for a day, npm’s download cache, and <code>/tmp</code> folders with nothing new for a day. The next install or build brings the first two back.</p></li>
+        <li><h3>Think first</h3><p>Build folders in projects you’re working on, simulators, and folders that may hold unsaved work. Each group says what clearing it costs. A simulator that’s running can’t be cleared.</p></li>
+        <li><h3>Large files</h3><p>Switch this on to see your own files of 1 GB or more. You tick each one by hand and it goes to the Bin. The space comes back when you empty the Bin.</p></li>
+      </ul>
+    </section>
+    <section class="practice single" aria-labelledby="setup">
+      <h2 id="setup">Three questions before it looks</h2>
+      <div>
+        <p><strong>Where are your projects?</strong> StorageBar looks only in the places you choose.</p>
+        <p><strong>Which are you in the middle of?</strong> Those stay out of the one-click clear.</p>
+        <p><strong>How much free space do you want to keep?</strong> The bar is full at your goal and changes colour when space runs low.</p>
+        <p>Until you’ve answered, it looks nowhere and clears nothing. It’s made for people who build software on a Mac.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="/apps/">← All apps</a>
+    <a href="mailto:kevin.chan@sproutlearn.co?subject=StorageBar">Contact</a>
+  </footer>
+</body>
+</html>
